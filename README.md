@@ -30,6 +30,7 @@ O programa não tem assinatura digital, então na primeira vez o Windows pode mo
 <img src="docs/smartscreen-2.png" width="420" alt="Ilustração do SmartScreen com o botão Executar assim mesmo destacado">
 
 O código está todo neste repositório, e se preferir você pode compilar o seu próprio exe.
+
 ## Antes de começar
 
 1. As duas contas precisam ter aberto o Dota 2 neste computador pelo menos uma vez.
@@ -68,6 +69,7 @@ A partir daí, o app abre com **★ Config base** já selecionada. Para trocar o
 ### Vai formatar o PC?
 
 Guarde a pasta `dotabaseconfig` em um pendrive, na nuvem ou em outro disco. Depois, coloque essa pasta junto do exe (ou em uma subpasta, até 4 níveis) e abra o app. Não mude o nome da pasta.
+
 ## Backup e restauração
 
 - **Fazer backup** (em **Para**) guarda o estado atual da conta.
