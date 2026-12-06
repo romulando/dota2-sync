@@ -1,0 +1,17 @@
+# Lista de permitidos: so entra no repositorio o que esta liberado aqui.
+# Backups, config base e executaveis ficam sempre de fora.
+*
+!.gitignore
+!.gitattributes
+!README.md
+!build.bat
+!app.ico
+!logo.png
+!Dota2ConfigCloner/
+!Dota2ConfigCloner/*.cs
+!Properties/
+!Properties/*.cs
+!installer/
+!installer/setup.iss
+!docs/
+!docs/tela.png
