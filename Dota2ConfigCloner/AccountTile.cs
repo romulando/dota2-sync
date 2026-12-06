@@ -116,7 +116,7 @@ namespace Dota2ConfigCloner
 				TextRenderer.DrawText(graphics, Account.SteamId, small, new Rectangle(8, 133, Width - 16, 16), Theme.Mist, flags);
 				if (IsCurrentBase)
 				{
-					TextRenderer.DrawText(graphics, "★ favorita", small, new Rectangle(8, 150, Width - 16, 16), Theme.Gold, flags);
+					TextRenderer.DrawText(graphics, "★ Favorita", small, new Rectangle(8, 150, Width - 16, 16), Theme.Gold, flags);
 				}
 			}
 
